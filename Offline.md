@@ -9,7 +9,7 @@ The [HTML5 Rocks Offline Tutorial](http://www.html5rocks.com/en/tutorials/offlin
 * Web SQL Database (deprecated) & Indexed Database API
 * Online/Offline Events
 
-## Application Cache 
+## Application Cache
 
 As mentioned in [A Beginner’s Guide to Using the Application Cache](http://www.html5rocks.com/en/tutorials/appcache/beginner/), using the appcache interface gives your application three advantages:
 

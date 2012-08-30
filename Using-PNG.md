@@ -9,9 +9,9 @@ PNG comes in three flavours; 8-bit, 24-bit and 32-bit. A 32-bit PNG is a 24-bit 
 
 ###Convert to 8-bit PNGs
 
-8-bit PNGs are mostly smaller than the 32-bit variety. There is no discernible difference in how smooth the transparent regions are in all browsers except in IE6 where the edges appear jagged. 
+8-bit PNGs are mostly smaller than the 32-bit variety. There is no discernible difference in how smooth the transparent regions are in all browsers except in IE6 where the edges appear jagged.
 
-[pngquant](http://www.libpng.org/pub/png/apps/pngquant.html) is a command line utility that can convert 32-bit PNGs to 8-bit ones. [There is a GUI](http://pngmini.com) and a [png8](https://github.com/perifer/png8) command line tool (OS X only) that wraps pngquant and some other utilities to make it easy to create 8-bit PNGs. 
+[pngquant](http://www.libpng.org/pub/png/apps/pngquant.html) is a command line utility that can convert 32-bit PNGs to 8-bit ones. [There is a GUI](http://pngmini.com) and a [png8](https://github.com/perifer/png8) command line tool (OS X only) that wraps pngquant and some other utilities to make it easy to create 8-bit PNGs.
 
 ### Using DD_BelatedPNG
 
@@ -23,5 +23,5 @@ Here are some techniques and guides:
  * [Clever PNG optimization techniques](http://www.smashingmagazine.com/2009/07/15/clever-png-optimization-techniques/)
  * [Clever JPEG optimization techniques](http://www.smashingmagazine.com/2009/07/01/clever-jpeg-optimization-techniques/)
  * [How to Optimize PNG and JPEG without Quality Loss](http://www.splashnology.com/article/how-to-optimize-png-and-jpeg-without-quality-loss-part-1/2071/)
- * [PNG Optimization Guide: More Clever Techniques](http://www.smashingmagazine.com/2009/07/25/png-optimization-guide-more-clever-techniques/). 
- * [Image Optimization: 9 best practices and tools](http://www.slideshare.net/stoyan/image-optimization-for-the-web-at-phpworks-presentation). 
+ * [PNG Optimization Guide: More Clever Techniques](http://www.smashingmagazine.com/2009/07/25/png-optimization-guide-more-clever-techniques/).
+ * [Image Optimization: 9 best practices and tools](http://www.slideshare.net/stoyan/image-optimization-for-the-web-at-phpworks-presentation).

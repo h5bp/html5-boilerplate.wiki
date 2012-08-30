@@ -17,7 +17,7 @@ The Isobar / Molecular Standards Doc started in the summer of 2009. Work continu
 
 > “Ongoing feedback was great (filling in a little bit since Paul left right after it launched) It was the #1 page on the isobar site forever and would make the rounds once every couple of months with a huge traffic spike as new people discovered it. It was actually very cool to have people come in for interviews and want to work with us because they'd seen the standards doc.” - Rob Larsen
 
-### Meanwhile... 
+### Meanwhile...
 
 The HTML5 Boilerplate was started in **Jan 2010** under the name "[frontend-pro-template](http://paulirish.com/i/d96e60.png)". Divya Manian and Paul Irish meet during SXSW at Halcyon (the coffee shop with s'mores). This was the first time they met in person to discuss the project, brainstorming was continued back and forth over IM.
 
@@ -29,7 +29,7 @@ On **Mar 20, 2010**, Divya made the [first outside contribution](https://gist.gi
 
 > “*Some sort of whimsy needs to be a part of every project.* But, it’s a bit tricky on a project that will be used by everyone, so the text selection color is a perfect spot for this” - Paul
 
-Paul also gave an early tease about the project to Rey Bango [in an interview](http://blog.reybango.com/2010/05/14/video-interviews-the-yayquery-crew-and-paul-irish-of-the-jquery-team/) (skip to 3:15 of the Paul video). Intrigue! 
+Paul also gave an early tease about the project to Rey Bango [in an interview](http://blog.reybango.com/2010/05/14/video-interviews-the-yayquery-crew-and-paul-irish-of-the-jquery-team/) (skip to 3:15 of the Paul video). Intrigue!
 
 ### It's never too early...
 
@@ -67,7 +67,7 @@ Shi Chuan starts to [contribute](https://github.com/h5bp/html5-boilerplate/commi
 
 ### A mobile home...
 
-**Dec 16, 2010** [Mobile Boilerplate](http://h5bp.com/mobile) launched 
+**Dec 16, 2010** [Mobile Boilerplate](http://h5bp.com/mobile) launched
 
 ### To infinity and beyond...
 

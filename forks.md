@@ -84,7 +84,7 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Boilerplate Theme | http://wordpress.org/extend/themes/boilerplate]]. A merger of the HTML5 Boilerplate and the Starkers theme.
 
-* [[Bones Theme | http://themble.com/bones]]. A Mobile-First responsive starter theme with LESS/Sass integration, based on H5BP. 
+* [[Bones Theme | http://themble.com/bones]]. A Mobile-First responsive starter theme with LESS/Sass integration, based on H5BP.
 
 * [[Brunelleschi Theme | http://kitmacallister.com/2011/brunelleschi/]]. With 1140 Grid integration.
 
@@ -101,7 +101,7 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 ## HTML5 Boilerplate Frameworks
 
-* [[Silverstripe HTML5 Boilerplate Theme | https://github.com/alex-zige/h5bp-silverstripe]] Theme based on 'blackcandy' and inherited all HTML5 Boilerplate default features.  
+* [[Silverstripe HTML5 Boilerplate Theme | https://github.com/alex-zige/h5bp-silverstripe]] Theme based on 'blackcandy' and inherited all HTML5 Boilerplate default features.
 
 * [[Concrete5 HTML5 Boilerplate Starter Theme | http://www.concrete5.org/marketplace/themes/theme-blank-html5-boilerplate/]]
 

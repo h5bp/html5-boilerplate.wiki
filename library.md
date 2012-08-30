@@ -90,10 +90,6 @@
 
 * [Building Better Font Stacks](http://www.codestyle.org/css/font-family/BuildBetterCSSFontStacks.shtml)
 
-* [[Internationalization tips|internationalization]] - Things to watch out for when using languages other than English.
-
-* [[Security|security]] - Always try to nail down your installation
-
 * Consider some opinionated [web do's and web dont's](http://webdosanddonts.com/)
 
 * Get your team hooked using the same [front-end coding standards and best practices](http://molecularvoices.molecular.com/standards/).

@@ -25,7 +25,7 @@
 * [[BAE Systems - Astute Class Submarines | http://www.astuteclass.com/]] - A BAE Systems information microsite for the Astute Class Nuclear Submarine
 * [[Banksimple|http://banksimple.com]]
 * [[Barack Obama|http://www.barackobama.com/]] - Official website of Barack Obama
-* [[Ben the Bodyguard |http://benthebodyguard.com/]] 
+* [[Ben the Bodyguard |http://benthebodyguard.com/]]
 * [[Betterfly|http://betterfly.com]]
 * [[BrowsingBetter |http://browsingbetter.com/]] - Educating users to ditch IE
 * [[Bent Bracke|http://bracke.dk/]]
@@ -112,7 +112,7 @@
 ### L
 
 * [[Lego Shop|http://shop.lego.com/]]
-* [[Lost Worlds Fairs |http://lostworldsfairs.com/]] - IE9 typography demo site 
+* [[Lost Worlds Fairs |http://lostworldsfairs.com/]] - IE9 typography demo site
 
 ### M
 
@@ -120,7 +120,7 @@
 * [[Made By Many|http://madebymany.com/]]
 * [[Mark Boulton|http://www.markboulton.co.uk/]]
 * [[Markdrop|http://markdrop.com/]]
-* [[Masondesu|http://masondesu.com/]] - BETA as hell, but you&#39;ll have a good time anyway. 
+* [[Masondesu|http://masondesu.com/]] - BETA as hell, but you&#39;ll have a good time anyway.
 * [[Meraki |http://meraki.com/]] - Cloud-managed Networking.
 * [[Mercedes-Benz A-Class |http://a-class.mercedes-benz.com/]] - New A-Class Mercedes-Benz – impressive website
 
