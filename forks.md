@@ -88,7 +88,7 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Brunelleschi Theme | http://kitmacallister.com/2011/brunelleschi/]]. With 1140 Grid integration.
 
-* [[Essence Theme | https://github.com/kevva/essence]]. With working build script integration
+* [[Essence Theme | https://github.com/kevva/essence]].
 
 * [[Handcrafted WP Starter Theme | http://randyjensenonline.com/thoughts/handcrafted-wp-starter-theme]]
 
