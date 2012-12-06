@@ -16,4 +16,4 @@ HTML5 Boilerplate has separate build script projects to help improve the perform
 
 * [[Node build script|https://github.com/h5bp/node-build-script]] - _work in progress_.
 
-* [[Yeoman|http://yeoman.io/]] - Next evolution of _Node build script_.
+* [[Yeoman|http://yeoman.io/]] - Next evolution of _Node build script_, in beta.
