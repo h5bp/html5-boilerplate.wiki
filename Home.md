@@ -15,3 +15,5 @@ HTML5 Boilerplate has separate build script projects to help improve the perform
 * [[Ant build script|https://github.com/h5bp/ant-build-script]] - How to [[merge the build script into your project|https://github.com/h5bp/ant-build-script/wiki/install]] and how to [[use the ant build script|https://github.com/h5bp/ant-build-script/wiki]].
 
 * [[Node build script|https://github.com/h5bp/node-build-script]] - _work in progress_.
+
+* [[Yeoman|http://yeoman.io/]] - _next evolution of node-build-script_.
