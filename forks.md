@@ -18,8 +18,6 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Django HTML5 Boilerplate | https://github.com/mike360/django-html5-boilerplate]]. A starting template for Django websites using HTML5 boilerplate.
 
-* [[Django-CMS HTML5 1140px Boilerplate | https://github.com/bitmazk/django-cms-html5-1140px-boilerplate]]: A django-cms project template
-
 * [[Drupal 7 HTML5 Boilerplate theme w/ SASS | http://drupal.org/project/boilerplate]]: A Drupal 7 base theme
 
 * [[Expressling | https://github.com/niftylettuce/expressling]]: Open source node.js + express application framework.
@@ -40,8 +38,6 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[HTML5 Boilerplate ASP.NET Web Forms (Web Application) Visual Studio 2010 Template | http://h5bpwebapptemplate.codeplex.com/]]
 
-* [[SASS/SCSS Boilerplate | https://github.com/grayghostvisuals/html5-boilerplate/tree/h5bp-scss]]. A SCSS version of the HTML5 Boilerplate. Feel free to fork this branch and make the sass/scss more sassy!
-
 * [[LESS Boilerplate | https://github.com/m6tt/less-boilerplate]]. A LESS version of HTML5 Boilerplate. Optimised for LESS CSS. Supports LESS compiling with build script.
 
 * [[MODX Boilerplate | https://github.com/anselmh/modx-boilerplate]]. A HTML5 Boilerplate based template set with chunks and template code for MODX Evolution + Revolution.
@@ -60,11 +56,7 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Rails Boilerplate | https://github.com/khelben/rails-boilerplate]]: Rails (>= 3.1) engine which provides html5boilerplate generators and assets.
 
-* [[Rails HTML5 Boilerplate Template | https://github.com/russfrisch/Rails-HTML5-Boilerplate-Template]]. Rails templates to setup a new project with HTML5 Boilerplate.
-
 * [[Sinatra HTML5 Boilerplate | https://github.com/sermoa/sinatra-html5boilerplate]]. Get started with HTML5 Boilerplate on Sinatra, includes Cucumber and Capybara.
-
-* [[Stacey CMS - HTML5Boilerplate Edition | https://github.com/svnlto/stacey]]. Joins Stacey and HTML5 Boilerplate.
 
 * [[WordPress CMS - Integrating the HTML5 Boilerplate (including Build Script) with WordPress | http://www.jaygeorge.co.uk/tag/boilerplate/]] : Tutorials on adjusting the HTML5 Boilerplate to fit your WordPress theme.
 
