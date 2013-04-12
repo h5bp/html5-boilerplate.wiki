@@ -7,7 +7,6 @@
 * [[10, The TV Series|http://www.10-la-serie.ch/]]
 * [[1.21 Jiggawatts|http://1.21jiggawatts.com/]] - My trilogy kicks your trilogy’s ass!
 * [[46elks|http://www.46elks.com/]] - Empowering your apps with Voice, SMS & MMS
-* [[5%|http://5porcento.org/]] - A brazilian blood donation&#39;s campaign
 * [[99designs.com |http://www.99designs.com/]] - Crowdsourced Graphic Design
 
 ### A
@@ -16,7 +15,7 @@
 * [[ala - illustration screendesign code|http://ala.ch/]]
 * [[Ampersand|http://ampersandconf.com/]] - The web typography conference
 * [[Art of Flight Movie|http://artofflightmovie.com/]]
-* [[astonmartin|http://astonmartin.com/]]
+* [[astonmartin|http://www.astonmartin.com/]]
 * [[Australia Post|http://auspost.com.au]]
 
 ### B
@@ -35,7 +34,6 @@
 * [[Chukar Cherries|http://www.chukar.com/]] - Ecommerce
 * [[Project Re:Brief by Google|http://www.projectrebrief.com/]]
 * [[Coleman Entrepreneurship Center at DePaul University|http://coleman.depaul.edu/]]
-* [[Color Api|http://www.colorapi.com/]] - Get color swatches from Flickr searches
 * [[ConceptSpace|http://conceptspace.at/]] - Austrian event venue
 * [[Contemporary Landscape Artist|http://contemporarylandscapeartist.co.uk]] - Sue Heron, Artist
 * [[Creative Commons|http://creativecommons.org/]]
@@ -48,7 +46,6 @@
 * [[dcurt.is|http://dcurt.is/]]
 * [[Dishonored|http://www.dishonored.com/]]
 * [[dl.bukkit.org|http://dl.bukkit.org/]]
-* [[doe.vc|http://doe.vc/]] - An URL shortener for 5% blood donation&#39;s campaign
 * [[Donald Jenkins|http://donaldjenkins.com/]]
 * [[Douglass, LLC|http://douglassllc.com/]]
 * [[De Eerste Kamer|http://deeerstekamer.nl/]] - Dutch Local Business e-commerce website
@@ -105,8 +102,6 @@
 ### K
 
 * [[Keep a Child Alive|http://buylife.org]]
-* [[Keynote UX |http://keynoteux.com/]] - Wireframing product
-* [[Killersupport.me|http://killersupport.me]] - Just another awesome helpdesk
 * [[Kobe Bryant|http://kb24.com/]] - Official Website of NBA Champion Kobe Bryant.
 
 
@@ -155,7 +150,6 @@
 * [[Pacific Northwest College of Art calendar |http://cal.pnca.edu]]
 * [[Pandora|http://pandora.com/]] - Pandora Radio.
 * [[ParkatmyHouse |http://www.parkatmyhouse.com/]] - Online parking space marketplace
-* [[PennyAce.com|http://pennyace.com/]] - One Search. All Auctions.
 * [[Photry.com|http://www.photry.com/]] - Cloud Photo Storage
 * [[PicsCraft |http://picscraft.com/demo/]] - Free Image Hosting Script
 * [[Pique Interactive|http://piqueinteractive.com/]] - An interactive collective
@@ -167,7 +161,6 @@
 
 * [[Racing Green|http://www.racinggreen.co.uk]] - Contemporary British men's designer clothing
 * [[Radio Sarajevo | http://radiosarajevo.ba/]] - News portal for a Sarajevo radio station.
-* [[Radisson Blu|http://design.radissonblu.com]] - Find the hotel that speaks to your sense of style
 * [[RailsInstaller|http://railsinstaller.org/]]
 * [[Redline Smalltalk|http://www.redline.st/]] - Smalltalk for the JVM
 * [[Rogie’s Lab|http://lab.komodomedia.com/]] - Rogie’s Laboratory, a series of HTML5/CSS3/JavaScript explosions.
@@ -216,7 +209,6 @@
 * [[Web Designer Wall|http://webdesignerwall.com]] - Design trends and tutorials
 * [[WebKit Clock|http://onotakehiko.com/webkitclock/]] - World clock made entirely using modern web technologies
 * [[Well Crafted |http://www.wellcrafted.is]] - A simple portfolio for designers.
-* [[Who Dribbled? |http://www.whodribbled.com/]]
 * [[WordAddict|http://wordaddict.fr]] - A web-based lexicon for language learners
 
 ### Y
