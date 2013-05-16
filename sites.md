@@ -143,6 +143,7 @@
 
 * [[Ogilvy South Africa|http://www.oi.co.za/]]
 * [[Ooyala | http://www.ooyala.com/]] - Ooyala is a video publishing &amp; analytics platform.
+* [[ONS FloorPlan | http://floorplan.ons.no]]
 
 ### P
 
