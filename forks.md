@@ -30,6 +30,8 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Grails | http://ghads.wordpress.com/2011/01/21/grails-html5-works/]]. How to integrate with Grails.
 
+* [[Ghost HTML5 Boilerplate | http://github.com/jdahdah/ghost-html5-boilerplate]] A barebones theme for Ghost based on HTML5-Boilerplate.
+
 * [[H5BP Rails | https://github.com/russfrisch/h5bp-rails]]. Rails 3.1+ compatible Application Template based on the HTML5 Boilerplate project.
 
 * [[HTML5 Boilerplate Plus+ | https://github.com/jaimie-van-santen/html5-boilerplate-plus]]. Bulletproof HTML5 polyfilling addition for non-modern browsers.
