@@ -18,6 +18,8 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Django HTML5 Boilerplate | https://github.com/mike360/django-html5-boilerplate]]. A starting template for Django websites using HTML5 boilerplate.
 
+* [[Django-H5BP | https://github.com/arruda/django-h5bp]]. A simple HTML5 Boilerplate Django app that has some predefined template Blocks, useful to be extended in any application template.
+
 * [[Drupal 7 HTML5 Boilerplate theme w/ SASS | http://drupal.org/project/boilerplate]]: A Drupal 7 base theme
 
 * [[Expressling | https://github.com/niftylettuce/expressling]]: Open source node.js + express application framework.
