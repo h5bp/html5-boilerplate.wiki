@@ -62,7 +62,7 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Sinatra HTML5 Boilerplate | https://github.com/sermoa/sinatra-html5boilerplate]]. Get started with HTML5 Boilerplate on Sinatra, includes Cucumber and Capybara.
 
-* [[Web Application Boilerplate | https://github.com/kriasoft/web-app-boilerplate]] : HTML5 Boilerplate extended with LESS and Gulp.js task runner.
+* [[Web App Boilerplate | https://github.com/kriasoft/web-app-boilerplate]]. HTML5 Boilerplate extended with LESS and Gulp.js task runner.
 
 * [[WordPress CMS - Integrating the HTML5 Boilerplate (including Build Script) with WordPress | http://www.jaygeorge.co.uk/tag/boilerplate/]] : Tutorials on adjusting the HTML5 Boilerplate to fit your WordPress theme.
 
