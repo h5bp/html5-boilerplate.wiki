@@ -1,4 +1,4 @@
-# Sites using HTML5 Boilerplates
+# Sites using HTML5 Boilerplate
 
 **Visit the [HTML5 Boilerplate Showcase](http://html5boilerplate.tumblr.com/) for more examples!**
 
