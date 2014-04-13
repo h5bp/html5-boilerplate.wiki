@@ -56,6 +56,8 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Node Express Boilerplate | https://github.com/mape/node-express-boilerplate]] : Joins HTML5 Boilerplate with Node.js, Expressjs, and Socket.io and more.
 
+* [[ProcessWire HTML5 Boilerplate | https://github.com/BlowbackDesign/PW-H5BP]] : Default HTML5 Boilerplate site profile for ProcessWire CMS/CMF.
+
 * [[PyroCMS theme | https://github.com/wturrell/pyrocms-h5bp-theme]].  Empty page template with standard JS/CSS libraries - more sophisticated "HTML5 Boilerplate"-based themes available in PyroCMS store.
 
 * [[Rails 3 HTML5 Boilerplate | https://github.com/Xac/Rails-3-HTML5-Boilerplate]]. Rails 3 implementation of HTML5 Boilerplate.
