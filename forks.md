@@ -48,6 +48,8 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[MODX Boilerplate | https://github.com/anselmh/modx-boilerplate]]. A HTML5 Boilerplate based template set with chunks and template code for MODX Evolution + Revolution.
 
+* [[BoilerX for MODX | https://github.com/jpdevries/boilerx]]. Makes HTML5 Boilerplate just a click away and adds some clever settings.
+
 * [[MotherEffin HTML5 Site | https://bitbucket.org/jacob4u2/mothereffin-html5-site]] : ASP.NET MVC 3 site template available as a [[Visual Studio Extension|http://visualstudiogallery.msdn.microsoft.com/2b462e2e-5215-4d07-a4de-4c31c432c12b]] with OpenID.
 
 * [[Nanoc HTML5 Boilerplate | https://github.com/jingoro/nanoc-html5boilerplate]]. A Nanoc skeleton project with HTML5 Boilerplate, Haml, Sass, Compass and more.
