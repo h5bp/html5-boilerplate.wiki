@@ -159,6 +159,10 @@
 * [[Playcobalt.com|http://playcobalt.com]]
 * [[Plink|http://labs.dinahmoe.com/plink/]] - Multiplayer music experience
 
+### Q
+
+* [[Quicklog.no|https://quicklog.no]] - Online travel log for reimbursements 
+
 ### R
 
 * [[Racing Green|http://www.racinggreen.co.uk]] - Contemporary British men's designer clothing
