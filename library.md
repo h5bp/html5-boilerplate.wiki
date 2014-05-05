@@ -53,6 +53,8 @@
 
 * [[JavaScript Patterns (Book)|http://oreilly.com/catalog/9780596806767]]
 
+* [[Smooth JavaScript Animation|http://velocityjs.org]]
+
 
 ## Embedded media
 
