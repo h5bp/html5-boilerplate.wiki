@@ -20,8 +20,6 @@
 
 ### B
 
-* [[BitSHOK - Web Design | http://www.bitshok.net]] - Web Design & Web Development services.
-* [[BAE Systems - Astute Class Submarines | http://www.astuteclass.com/]] - A BAE Systems information microsite for the Astute Class Nuclear Submarine
 * [[Banksimple|http://banksimple.com]]
 * [[Barack Obama|http://www.barackobama.com/]] - Official website of Barack Obama
 * [[Ben the Bodyguard |http://benthebodyguard.com/]]
@@ -33,7 +31,6 @@
 
 * [[Chukar Cherries|http://www.chukar.com/]] - Ecommerce
 * [[Project Re:Brief by Google|http://www.projectrebrief.com/]]
-* [[Coleman Entrepreneurship Center at DePaul University|http://coleman.depaul.edu/]]
 * [[ConceptSpace|http://conceptspace.at/]] - Austrian event venue
 * [[Contemporary Landscape Artist|http://contemporarylandscapeartist.co.uk]] - Sue Heron, Artist
 * [[Creative Commons|http://creativecommons.org/]]
@@ -188,10 +185,8 @@
 
 ### T
 
-* [[Timeline Harvard Kennedy School: Celebrating 75 Years|http://special.hks.harvard.edu/75/history/timeline/]] - The timeline iframe
 * [[The Showcase School of Photography|http://www.theshowcaseschool.com/]] - Adult Education Photography Classes in Atlanta, GA
 * [[Thompson Punke|http://thompsonpunke.com/]]
-* [[Tradeshift|http://tradeshift.com/]]
 * [[Treehouse|http://teamtreehouse.com/]] - Formerly Think Vitamin Membership.
 * [[Turkish e-Government Gateway Portal|https://www.turkiye.gov.tr]] - e-Government Gateway and Service Portal of Turkey
 * [[Twist our Words| http://twist.channel4.com/]] - Innovative site by Channel4 splicing together clips of celebs to create sentences
