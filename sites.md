@@ -42,7 +42,6 @@
 
 ### D
 
-* [[DarkWingsGuild|http://darkwingsguild.com/]]
 * [[dcurt.is|http://dcurt.is/]]
 * [[Dishonored|http://www.dishonored.com/]]
 * [[dl.bukkit.org|http://dl.bukkit.org/]]
