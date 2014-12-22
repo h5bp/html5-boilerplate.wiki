@@ -4,7 +4,6 @@
 
 ### 0-9
 
-* [[10, The TV Series|http://www.10-la-serie.ch/]]
 * [[1.21 Jiggawatts|http://1.21jiggawatts.com/]] - My trilogy kicks your trilogy’s ass!
 * [[30suns|http://30suns.com/]] - Start publishing service incidents on a status dashboard
 * [[46elks|http://www.46elks.com/]] - Empowering your apps with Voice, SMS & MMS
