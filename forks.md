@@ -10,8 +10,6 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Codeigniter Boilerplate | http://ariok.github.com/codeigniter-boilerplate]]. Codeigniter Boilerplate helps Codeigniter developers to start a new project in just a few minutes thanks to a simple template based on HTML5 Boilerplate.
 
-* [[Codeigniter Boilerplate + Twitter Bootstrap | https://github.com/vesparny/codeigniter-html5boilerplate-twitter-bootstrap]]. Skeleton codeigniter application based on HTML5 Boilerplate and Twitter Bootstrap .
-
 * [[Compass HTML5 Boilerplate | http://github.com/sporkd/compass-html5-boilerplate ]]. Compass extension based on HTML5 Boilerplate.
 
 * [[Django HTML5Boilerplate |https://github.com/HowlingEverett/django-html5boilerplate]]. HTML5 Boilerplate set up for Django with templates and media folders.
@@ -34,8 +32,6 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Ghost HTML5 Boilerplate | http://github.com/jdahdah/ghost-html5-boilerplate]] A barebones theme for Ghost based on HTML5-Boilerplate.
 
-* [[Gulp.js Build Script| https://github.com/rejas/gulp-build-script]]: Build script based on [[gulp.js | http://gulpjs.com/]].
-
 * [[H5BP Rails | https://github.com/russfrisch/h5bp-rails]]. Rails 3.1+ compatible Application Template based on the HTML5 Boilerplate project.
 
 * [[HTML5 Boilerplate Plus+ | https://github.com/jaimie-van-santen/html5-boilerplate-plus]]. Bulletproof HTML5 polyfilling addition for non-modern browsers.
@@ -43,10 +39,6 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 * [[HTML5 Boilerplate ASP.NET MVC3 Visual Studio 2010 Template | http://www.jondavis.net/techblog/post/2011/04/24/HTML5-Boilerplate-Visual-Studio-2010-Template.aspx]]
 
 * [[HTML5 Boilerplate ASP.NET Web Forms (Web Application) Visual Studio 2010 Template | http://h5bpwebapptemplate.codeplex.com/]]
-
-* [[LESS Boilerplate | https://github.com/m6tt/less-boilerplate]]. A LESS version of HTML5 Boilerplate. Optimised for LESS CSS. Supports LESS compiling with build script.
-
-* [[MODX Boilerplate | https://github.com/anselmh/modx-boilerplate]]. A HTML5 Boilerplate based template set with chunks and template code for MODX Evolution + Revolution.
 
 * [[BoilerX for MODX | https://github.com/jpdevries/boilerx]]. Makes HTML5 Boilerplate just a click away and adds some clever settings.
 
@@ -61,8 +53,6 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 * [[ProcessWire HTML5 Boilerplate | https://github.com/BlowbackDesign/PW-H5BP]] : Default HTML5 Boilerplate site profile for ProcessWire CMS/CMF.
 
 * [[PyroCMS theme | https://github.com/wturrell/pyrocms-h5bp-theme]].  Empty page template with standard JS/CSS libraries - more sophisticated "HTML5 Boilerplate"-based themes available in PyroCMS store.
-
-* [[Rails 3 HTML5 Boilerplate | https://github.com/Xac/Rails-3-HTML5-Boilerplate]]. Rails 3 implementation of HTML5 Boilerplate.
 
 * [[Rails Boilerplate | https://github.com/khelben/rails-boilerplate]]: Rails (>= 3.1) engine which provides html5boilerplate generators and assets.
 
@@ -86,13 +76,7 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[Annex Theme | https://github.com/asuh/Annex]]. Wordpress annexed HTML5 Boilerplate theme, featuring Twenty Eleven and Boilerplate themes.
 
-* [[Boilerplate Theme | http://wordpress.org/extend/themes/boilerplate]]. A merger of the HTML5 Boilerplate and the Starkers theme.
-
 * [[Bones Theme | http://themble.com/bones]]. A Mobile-First responsive starter theme with LESS/Sass integration, based on H5BP.
-
-* [[Brunelleschi Theme | http://kitmacallister.com/2011/brunelleschi/]]. With 1140 Grid integration.
-
-* [[Essence Theme | https://github.com/kevva/essence]]
 
 * [[Handcrafted WP Starter Theme | http://randyjensenonline.com/thoughts/handcrafted-wp-starter-theme]]
 
@@ -113,11 +97,7 @@ There are thousands of forks, frameworks, and themes that make use of HTML5 Boil
 
 * [[HTML5 Boilerplate Extension for Contao | http://www.contao.org/extension-list/view/html5boilerplate.90053.en.html]]
 
-* [[HTML5 Boilerplate for Shopify | http://html5boilerplateforshopify.com/]]
-
 * [[HTML5 Boilerplate for Stacey | http://bitbucket.org/marcos/stacey-html5-boilerplate/]]
-
-* [[HTML5 Boilerplate Prototype for Quplo | http://blog.quplo.com/2010/08/create-a-prototype-with-the-html5-boilerplate/]]
 
 * [[HTML5 Boilerplate Template Bundle for TextMate | http://www.dontcom.com/post/1546820479/html5-boilerplate-textmate-template-bundles]]
 
