@@ -120,6 +120,7 @@
 * [[Modea | http://www.modea.com]] - a digital advertising agency specializing in digital media, advertising, and internet marketing.
 * [[Modernizr|http://www.modernizr.com]] - Modernizr is an open-source JavaScript library that helps you build the next generation of HTML5 and CSS3-powered websites
 * [[MOG|http://mog.com]]
+* [[Monitor My Home|http://www.monitormyhome.com/]] - Monitor My Home hosts the Beginner's Guide to Home Automation technology, complete with SMIL SVG animations.
 * [[Mother Effing text-shadow|http://mothereffingtextshadow.com/]]
 * [[Moveline|http://www.moveline.com/]]
 * [[Museum of Contemporary Craft|http://mocc.pnca.edu]]
