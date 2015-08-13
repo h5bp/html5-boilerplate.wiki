@@ -202,6 +202,7 @@
 ### V
 
 * [[VideoJS|http://videojs.com]] - Free and open source HTML5 video player
+* [[Vitalkomplex Dr. Wolz | http://vitalkomplex-drwolz.de/]] - Groundbreaking new nutritional supplements! (typo3, bootstrap, html5-boilerplate)
 
 ### W
 
