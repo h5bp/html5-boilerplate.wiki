@@ -212,6 +212,7 @@
 * [[WebKit Clock|http://onotakehiko.com/webkitclock/]] - World clock made entirely using modern web technologies
 * [[Well Crafted |http://www.wellcrafted.is]] - A simple portfolio for designers.
 * [[WordAddict|http://wordaddict.fr]] - A web-based lexicon for language learners
+* [[Winni|https://www.winni.in] - An ecommerce website, bringing gifts delivery bit closer to people
 
 ### Y
 
