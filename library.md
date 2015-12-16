@@ -96,4 +96,4 @@
 
 * Get your team hooked using the same [front-end coding standards and best practices](http://molecularvoices.molecular.com/standards/).
 
-* What should a developer know before building a public web site? [Stackoverflow](http://stackoverflow.com/questions/72394/what-should-a-developer-know-before-building-a-public-web-site) great summaries.
+* What should a developer know before building a public web site? [Stack Overflow](http://stackoverflow.com/questions/72394/what-should-a-developer-know-before-building-a-public-web-site) great summaries.
