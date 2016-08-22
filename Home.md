@@ -8,10 +8,3 @@ This wiki contains additional development information and links to projects and 
 
 * Read the [[history|history]] about how HTML5 Boilerplate came to exist.
 
-## Build scripts
-
-HTML5 Boilerplate has separate build script projects to help improve the performance of your site/app in a production environment.
-
-* [[Ant build script|https://github.com/h5bp/ant-build-script]] - How to [[merge the build script into your project|https://github.com/h5bp/ant-build-script/wiki/install]] and how to [[use the ant build script|https://github.com/h5bp/ant-build-script/wiki]].
-
-* [[Yeoman|http://yeoman.io/]] - Next evolution of _Node build script_.
