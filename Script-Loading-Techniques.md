@@ -6,14 +6,14 @@ Initially when JavaScript was only used as functions, best practice was to combi
 
 *Attribution: “Even Faster Web Sites, by Steve Souders. Copyright 2009 Steve Souders, 978-0-596-52230-8.”*
 
-##Script Loading
+## Script Loading
 Normally, most browsers download components in parallel, but that’s not the case for external scripts. When the browser starts downloading an external script, it won’t start any additional downloads until the script has been completely downloaded, parsed, and executed.
 
 ###Normal Script Src
 The nice thing about loading the external script the normal way is that execution order is preserved across all browsers. The external script is downloaded, parsed, and executed. After that, the inlined code is parsed and executed. There are no race conditions.
 <a href="http://stevesouders.com/cuzillion/?ex=10008&title=Scripts+Block+Downloads">Demo</a>
 
-###XHR Eval
+### XHR Eval
 This technique loads scripts in parallel, but it doesn't preserve execution order. Therefore, the inlined code is executed before the external script finishes downloading. This results in an undefined symbol error because the inlined code references EFWS, which isn't yet defined. <a href="http://stevesouders.com/cuzillion/?ex=10009&title=Load+Scripts+using+XHR+Eval">Demo</a>
 
 ### XHR Injection
