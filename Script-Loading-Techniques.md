@@ -9,7 +9,7 @@ Initially when JavaScript was only used as functions, best practice was to combi
 ## Script Loading
 Normally, most browsers download components in parallel, but that’s not the case for external scripts. When the browser starts downloading an external script, it won’t start any additional downloads until the script has been completely downloaded, parsed, and executed.
 
-###Normal Script Src
+### Normal Script Src
 The nice thing about loading the external script the normal way is that execution order is preserved across all browsers. The external script is downloaded, parsed, and executed. After that, the inlined code is parsed and executed. There are no race conditions.
 <a href="http://stevesouders.com/cuzillion/?ex=10008&title=Scripts+Block+Downloads">Demo</a>
 
