@@ -25,7 +25,7 @@ The script is loaded via an iframe. The external script's code is put inside an 
 ### Script DOM Element
 This technique succeeds in loading the scripts in parallel across all major browsers, but the execution order is preserved only in Firefox and Opera. In other browsers, an undefined symbol error occurs because the inlined code references EFWS, which isn't yet defined. <a href="http://stevesouders.com/cuzillion/?ex=10010&title=Script+Dom+Element">Demo</a>
 
-###Script Defer
+### Script Defer
 The DEFER attribute is part of the HTML 4 specification, but it is only supported in IE, and even there execution order is not preserved, resulting in undefined symbol errors. In other browsers, it will have no effect and the external script will still block downloads and rendering in the page. <a href="http://stevesouders.com/cuzillion/?ex=10013&title=Script+Defer">Demo</a>
 
 ### document.write Script Tag
