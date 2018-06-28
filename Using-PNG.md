@@ -3,7 +3,7 @@ There are some things to keep in mind when using the PNG image format.
 
 PNG comes in three flavours; 8-bit, 24-bit and 32-bit. A 32-bit PNG is a 24-bit PNG with a transparent alpha channel. [8-bit PNGs with transparency are recognized mostly by IE6](http://www.sitepoint.com/png8-the-clear-winner/ "PNG8 - The Clear Winner"), while transparent 32-bit PNGs are not. So, you can do one of three things with transparent/semi-transparent 32-bit PNG images for IE6:
 
-1. Convert to 8-bit PNGs
+1. Convert to 8-bit PNGs.
 2. Use the included DD_BelatedPNG script to render them correctly.
 3. If the transparent region is going to be in front of a solid color, you can use [TweakPNG](http://entropymine.com/jason/tweakpng/) to make sure that the 32-bit PNG renders a particular color instead of the typical grey-blue color for transparent regions. You can set the color by editing the "bKGD" attribute.
 
