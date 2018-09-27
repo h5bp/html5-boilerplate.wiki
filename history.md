@@ -8,10 +8,8 @@ The boilerplate was started with the above quote in mind. While at Isobar / Mole
 
 ### But first...
 
-
-<a href="http://www.flickr.com/photos/paul_irish/6607270967/sizes/l/in/photostream/">
-![](http://farm8.staticflickr.com/7029/6607270967_3f77e7e698.jpg)
-</a> the first written evidence of h5bp. see "starting template" at the bottom
+[![](http://farm8.staticflickr.com/7029/6607270967_3f77e7e698.jpg)](http://www.flickr.com/photos/paul_irish/6607270967/sizes/l/in/photostream/)  
+The first written evidence of h5bp. See "starting template" at the bottom.
 
 The Isobar / Molecular Standards Doc started in the summer of 2009. Work continued throughout the year. On **April 30th, 2010**, it went public ([original post](http://na.isobar.com/2010/our-front-end-development-best-practices/)). Feedback was fantastic and a lot of people started adopting / following the guidelines laid out in this doc.
 
@@ -35,7 +33,7 @@ Paul also gave an early tease about the project to Rey Bango [in an interview](h
 
 ![wassup sass](http://paulirish.com/i/ba2700.png)
 
-**May 14th, 2010**, the team starts to experiment with Sass. Divya was the catalyst behind this because as she claims.. “Paul does not believe in being an early adopter :P”. But the project setted on using CSS to appeal to a wider audience.
+**May 14th, 2010**, the team starts to experiment with Sass. Divya was the catalyst behind this because as she claims.. “Paul does not believe in being an early adopter :P”. But the project settled on using CSS to appeal to a wider audience.
 
 ### Did you know...
 
@@ -67,7 +65,7 @@ Shi Chuan starts to [contribute](https://github.com/h5bp/html5-boilerplate/commi
 
 ### A mobile home...
 
-**Dec 16, 2010** [Mobile Boilerplate](http://h5bp.com/mobile) launched
+**Dec 16, 2010** [Mobile Boilerplate](https://html5boilerplate.com/mobile) launched
 
 ### To infinity and beyond...
 
