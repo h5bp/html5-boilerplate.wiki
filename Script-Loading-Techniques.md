@@ -19,6 +19,9 @@ This technique loads scripts in parallel, but it doesn't preserve execution orde
 ### XHR Injection
 When the response is received, it's injected into the page by setting the text of a dynamically created script element. This technique loads scripts in parallel, but it doesn't preserve execution order. <a href="http://stevesouders.com/cuzillion/?ex=10015&title=XHR+Injection">Demo</a>
 
+### Fetch Injection
+Fetch Inject implements a Web performance optimization technique known as [Fetch Injection](https://hackcabin.com/post/managing-async-dependencies-javascript/) for managing asynchronous JavaScript dependencies. It works for stylesheets too, and was designed to be extensible for any resource type that can be loaded using `fetch`. [Demo](https://codepen.io/jhabdas/pen/MpVeOE?editors=0012)
+
 ### Script in Iframe
 The script is loaded via an iframe. The external script's code is put inside an HTML document, and that HTML document is loaded as an iframe. This succeeds in loading the scripts in parallel, but, similar to the XHR techniques, execution order is not preserved. Therefore, the inlined code is executed before the external script finishes downloading. <a href="http://stevesouders.com/cuzillion/?ex=10012&title=Script+in+Iframe">Demo</a>
 
