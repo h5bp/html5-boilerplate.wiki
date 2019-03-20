@@ -29,12 +29,13 @@
 
 ### C
 
+* [[Christianoliff.com|https://Christianoliff.com]] - Christian Oliff, Web Developer
 * [[Chukar Cherries|http://www.chukar.com/]] - Ecommerce
 * [[Project Re:Brief by Google|http://www.projectrebrief.com/]]
 * [[ConceptSpace|http://conceptspace.at/]] - Austrian event venue
 * [[Contemporary Landscape Artist|http://contemporarylandscapeartist.co.uk]] - Sue Heron, Artist
-* [[Creative Commons|http://creativecommons.org/]]
-* [[CSS-Tricks|http://css-tricks.com]] - A web design community
+* [[Creative Commons|https://creativecommons.org/]]
+* [[CSS-Tricks|https://css-tricks.com]] - A web design community
 
 
 ### D
@@ -63,7 +64,6 @@
 * [[Georgia vs Verdana (from WebType)|http://georgiaverdana.com/]]
 * [[Georgia Web Development|http://gawebdev.com]]
 * [[GoldCoast Oceanfest 2012|http://goldcoastoceanfest.co.uk/]] - A UK Surf &amp; Music Festival
-* [[Google Music Tour|http://music.googlevendorcontent.com/about/tour/]]
 * [[Grocery Manufacturers Association|http://www.gmaonline.org/]]
 * [[Getquantify|http://www.getquantify.com/]]
 
@@ -79,12 +79,11 @@
 ### I
 
 * [[IDG|http://idg.com/]] - International Data Group
-* [[Initializr|http://www.initializr.com]] - Initializr is an HTML5 templates generator to help you getting started with a new web project based on HTML5 Boilerplate
 * [[intellisult.com|http://www.intellisult.com]] - The best and most intelligent insult generator on the web!
 * [[Introduce Me|http://introd.uce.me]] - A web app for introducing people to each other
 * [[Isobar Code Standards|http://na.isobar.com/standards/]] - Front-end Code Standards &amp; Best Practices
 * [[Is It Greenbin Week In Halifax?|http://isitgreenbinweekinhalifax.com]] - does exactly what it says
-* [[ITV News|http://www.itv.com/news/]]
+* [[ITV News|https://www.itv.com/news/]]
 
 ### J
 
@@ -118,7 +117,7 @@
 
 * [[Mike Dignam | http://www.mikedignam.com/]] - Mike Dignam is an acoustic guitarist/vocalist from the UK
 * [[Modea | http://www.modea.com]] - a digital advertising agency specializing in digital media, advertising, and internet marketing.
-* [[Modernizr|http://www.modernizr.com]] - Modernizr is an open-source JavaScript library that helps you build the next generation of HTML5 and CSS3-powered websites
+* [[Modernizr|https://www.modernizr.com]] - Modernizr is an open-source JavaScript library that helps you build the next generation of HTML5 and CSS3-powered websites
 * [[MOG|http://mog.com]]
 * [[Monitor My Home|http://www.monitormyhome.com/]] - Monitor My Home hosts the Beginner's Guide to Home Automation technology, complete with SMIL SVG animations.
 * [[Mother Effing text-shadow|http://mothereffingtextshadow.com/]]
@@ -146,7 +145,7 @@
 
 * [[P2PU|http://p2pu.org/]] - Learn anything with your peers
 * [[Pacific Northwest College of Art calendar |http://cal.pnca.edu]]
-* [[Pandora|http://pandora.com/]] - Pandora Radio.
+* [[Pandora|https://www.pandora.com/]] - Pandora Radio.
 * [[ParkatmyHouse |http://www.parkatmyhouse.com/]] - Online parking space marketplace
 * [[Photry.com|http://www.photry.com/]] - Cloud Photo Storage
 * [[PicsCraft |http://picscraft.com/demo/]] - Free Image Hosting Script
