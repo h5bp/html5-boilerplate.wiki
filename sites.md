@@ -1,6 +1,6 @@
 # Sites using HTML5 Boilerplate
 
-**Visit the [HTML5 Boilerplate Showcase](http://html5boilerplate.tumblr.com/) for more examples!**
+**Visit the [HTML5 Boilerplate Showcase](http://h5bp.net/) for more examples!**
 
 ### 0-9
 
