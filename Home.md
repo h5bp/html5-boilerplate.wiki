@@ -7,5 +7,3 @@ This wiki contains additional development information and links to projects and 
 * Browse information and articles on [[Better Web Development|library]].
 
 * Read the [[history|history]] about how HTML5 Boilerplate came to exist.
-
-t
