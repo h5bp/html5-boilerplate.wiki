@@ -112,11 +112,11 @@ Using the build script on a Wordpress theme introduces a significant problem: Wo
 
 To make the build script output files that reference the correct url `/wp-content/themes/<theme-name>/js/scripts-xxxx.js`, the build.xml file must be modified. Edit the 2 regular expressions near lines 599 (for js) and 699 (for css) to include the Wordpress PHP that dynamically references the theme's folder: (the line to add is indented)
 
-    <replaceregexp match="&lt;!-- scripts concatenated [\d\w\s\W]*?!-- 
-    end ((scripts)|(concatenated and minified scripts))--&gt;" 
-    replace="&lt;script src='
-        &lt;?php bloginfo('template_url'); ?&gt;/
-    ${dir.js}/scripts-${build.number}.min.js\'&gt;&lt;/script&gt;" flags="m">
+`    <replaceregexp match="&lt;!-- scripts concatenated [\d\w\s\W]*?!-- `
+    `end ((scripts)|(concatenated and minified scripts))--&gt;" `
+    `replace="&lt;script src='`
+        `&lt;?php bloginfo('template_url'); ?&gt;/`
+    `${dir.js}/scripts-${build.number}.min.js\'&gt;&lt;/script&gt;" flags="m">`
 
 ### Basic Tasks
 
